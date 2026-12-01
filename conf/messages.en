@@ -14,6 +14,7 @@ site.govuk = GOV.UK
 site.confirm = Confirm
 site.cancel = Cancel
 site.processing = We are processing your request to leave this service.
+site.print = Print this page
 
 date.day = Day
 date.month = Month
